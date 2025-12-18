@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "340120085404",
+    "project_id": "deutsch-flashcards-6fb57",
+    "storage_bucket": "deutsch-flashcards-6fb57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340120085404:android:e101b25dd01c64d6d35e59",
+        "android_client_info": {
+          "package_name": "com.example.deutsch_flashcards"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLJDsLDbM-ZGNUg7mGS0_vNSW1prAranc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
