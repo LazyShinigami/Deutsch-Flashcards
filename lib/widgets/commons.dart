@@ -73,6 +73,7 @@ class TxtField extends StatelessWidget {
   Widget build(BuildContext context) {
     return TextField(
       controller: controller,
+      // obscureText: obscureText,
       style: TextStyle(color: Colors.white),
       decoration: InputDecoration(
         focusedBorder: OutlineInputBorder(
